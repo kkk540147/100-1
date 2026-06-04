@@ -1,0 +1,9 @@
+{
+  "name": "100万円消耗戦",
+  "short_name": "消耗戦",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "icons": []
+}
